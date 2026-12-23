@@ -22,17 +22,17 @@ Entiendo la ingeniería como algo transversal: me interesa saber cómo encaja to
 
 Lo que construyo en mi tiempo libre y en la universidad, con la plataforma donde puedes probarlo.
 
-<p align="center"><a href="https://github.com/Glinbor10/housely"><img src="assets/cards/housely.png" width="830" alt="Housely, en producción: limpieza y gastos de la casa, repartidos con justicia. PWA instalable y Android (APK) próximamente. React, TypeScript, Firebase y MUI." /></a></p>
+<p align="center"><a href="https://github.com/glinbor-studio/housely"><img src="assets/cards/housely.svg" width="830" alt="Housely, en producción: limpieza y gastos de la casa, repartidos con justicia. PWA instalable y Android (APK). React, TypeScript, Firebase y MUI." /></a></p>
 
-<p align="center"><a href="https://housely-prod.web.app"><img src="assets/cards/btn-try-414.png" width="414" height="44" alt="Probar la app de Housely" /></a><a href="https://github.com/Glinbor10/housely"><img src="assets/cards/btn-code-414.png" width="414" height="44" alt="Código de Housely en GitHub" /></a></p>
+<p align="center"><a href="https://housely-prod.web.app"><img src="assets/cards/btn-try-276.png" width="276" height="44" alt="Probar la app de Housely" /></a><a href="https://github.com/glinbor-studio/housely/releases/latest"><img src="assets/cards/btn-apk-276.png" width="276" height="44" alt="Descargar el APK de Housely" /></a><a href="https://github.com/glinbor-studio/housely"><img src="assets/cards/btn-code-276.png" width="276" height="44" alt="Código de Housely en GitHub" /></a></p>
 
-<p align="center"><a href="https://github.com/Glinbor10/holgura"><img src="assets/cards/holgura.png" width="830" alt="Holgura, en progreso: cuánto puedes gastar de verdad, sin cuentas, sin servidores y sin permiso de internet. App Android (APK). React, TypeScript, Capacitor y SQLite." /></a></p>
+<p align="center"><a href="https://github.com/glinbor-studio/holgura"><img src="assets/cards/holgura.png" width="830" alt="Holgura, en progreso: cuánto puedes gastar de verdad, sin cuentas, sin servidores y sin permiso de internet. App Android (APK). React, TypeScript, Capacitor y SQLite." /></a></p>
 
-<p align="center"><a href="https://github.com/Glinbor10/holgura/releases/latest"><img src="assets/cards/btn-apk-414.png" width="414" height="44" alt="Descargar el APK de Holgura" /></a><a href="https://github.com/Glinbor10/holgura"><img src="assets/cards/btn-code-414.png" width="414" height="44" alt="Código de Holgura en GitHub" /></a></p>
+<p align="center"><a href="https://github.com/glinbor-studio/holgura/releases/latest"><img src="assets/cards/btn-apk-414.png" width="414" height="44" alt="Descargar el APK de Holgura" /></a><a href="https://github.com/glinbor-studio/holgura"><img src="assets/cards/btn-code-414.png" width="414" height="44" alt="Código de Holgura en GitHub" /></a></p>
 
-<p align="center"><a href="https://github.com/Glinbor10/streamore"><img src="assets/cards/streamore.png" width="830" alt="Streamore, en progreso: un solo reproductor Flutter para Android y Windows. Android (APK), Windows (Microsoft Store) y Android TV próximamente. Flutter, Dart, Riverpod y media_kit." /></a></p>
+<p align="center"><a href="https://github.com/glinbor-studio/streamore"><img src="assets/cards/streamore.svg" width="830" alt="Streamore, en producción: un solo reproductor Flutter para Android y Windows. Android (APK) y Windows (Microsoft Store). Flutter, Dart, Riverpod y media_kit." /></a></p>
 
-<p align="center"><a href="https://apps.microsoft.com/detail/9NHR5R59ZSVC"><img src="assets/cards/btn-store-276.png" width="276" height="44" alt="Streamore en la Microsoft Store" /></a><a href="https://github.com/Glinbor10/streamore/releases/latest"><img src="assets/cards/btn-apk-276.png" width="276" height="44" alt="Descargar el APK de Streamore" /></a><a href="https://github.com/Glinbor10/streamore"><img src="assets/cards/btn-code-276.png" width="276" height="44" alt="Código de Streamore en GitHub" /></a></p>
+<p align="center"><a href="https://apps.microsoft.com/detail/9NHR5R59ZSVC"><img src="assets/cards/btn-store-276.png" width="276" height="44" alt="Streamore en la Microsoft Store" /></a><a href="https://github.com/glinbor-studio/streamore/releases/latest"><img src="assets/cards/btn-apk-276.png" width="276" height="44" alt="Descargar el APK de Streamore" /></a><a href="https://github.com/glinbor-studio/streamore"><img src="assets/cards/btn-code-276.png" width="276" height="44" alt="Código de Streamore en GitHub" /></a></p>
 
 <p align="center"><a href="https://github.com/Glinbor10/SectorMindAI"><img src="assets/cards/sectormind.png" width="830" alt="SectorMindAI, trabajo de fin de grado con nota 9,4: plataforma de reservas para pequeños negocios con un asistente de IA conversacional. Aplicación web. Python, Flask, Rasa, PostgreSQL y Docker." /></a></p>
 
@@ -64,6 +64,9 @@ Lo que construyo en mi tiempo libre y en la universidad, con la plataforma donde
 **DevOps & Cloud**
 
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,linux,bash&theme=dark" />
+<img src="assets/icons/rancher.svg" width="48" height="48" alt="Rancher" />
+<img src="assets/icons/k9s.svg" width="48" height="48" alt="k9s" />
+<img src="assets/icons/n8n.svg" width="48" height="48" alt="n8n" />
 
 **Bases de datos**
 

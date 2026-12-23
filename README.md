@@ -22,9 +22,9 @@ Entiendo la ingeniería como algo transversal: me interesa saber cómo encaja to
 
 Lo que construyo en mi tiempo libre y en la universidad, con la plataforma donde puedes probarlo.
 
-<p align="center"><a href="https://github.com/glinbor-studio/housely"><img src="assets/cards/housely.png" width="830" alt="Housely, en producción: limpieza y gastos de la casa, repartidos con justicia. PWA instalable y Android (APK) próximamente. React, TypeScript, Firebase y MUI." /></a></p>
+<p align="center"><a href="https://github.com/glinbor-studio/housely"><img src="assets/cards/housely.svg" width="830" alt="Housely, en producción: limpieza y gastos de la casa, repartidos con justicia. PWA instalable y Android (APK). React, TypeScript, Firebase y MUI." /></a></p>
 
-<p align="center"><a href="https://housely-prod.web.app"><img src="assets/cards/btn-try-414.png" width="414" height="44" alt="Probar la app de Housely" /></a><a href="https://github.com/glinbor-studio/housely"><img src="assets/cards/btn-code-414.png" width="414" height="44" alt="Código de Housely en GitHub" /></a></p>
+<p align="center"><a href="https://housely-prod.web.app"><img src="assets/cards/btn-try-276.png" width="276" height="44" alt="Probar la app de Housely" /></a><a href="https://github.com/glinbor-studio/housely/releases/latest"><img src="assets/cards/btn-apk-276.png" width="276" height="44" alt="Descargar el APK de Housely" /></a><a href="https://github.com/glinbor-studio/housely"><img src="assets/cards/btn-code-276.png" width="276" height="44" alt="Código de Housely en GitHub" /></a></p>
 
 <p align="center"><a href="https://github.com/glinbor-studio/holgura"><img src="assets/cards/holgura.png" width="830" alt="Holgura, en progreso: cuánto puedes gastar de verdad, sin cuentas, sin servidores y sin permiso de internet. App Android (APK). React, TypeScript, Capacitor y SQLite." /></a></p>
 
@@ -64,6 +64,9 @@ Lo que construyo en mi tiempo libre y en la universidad, con la plataforma donde
 **DevOps & Cloud**
 
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,linux,bash&theme=dark" />
+<img src="assets/icons/rancher.svg" width="48" height="48" alt="Rancher" />
+<img src="assets/icons/k9s.svg" width="48" height="48" alt="k9s" />
+<img src="assets/icons/n8n.svg" width="48" height="48" alt="n8n" />
 
 **Bases de datos**
 

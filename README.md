@@ -30,7 +30,7 @@ Lo que construyo en mi tiempo libre y en la universidad, con la plataforma donde
 
 <p align="center"><a href="https://github.com/glinbor-studio/holgura/releases/latest"><img src="assets/cards/btn-apk-414.png" width="414" height="44" alt="Descargar el APK de Holgura" /></a><a href="https://github.com/glinbor-studio/holgura"><img src="assets/cards/btn-code-414.png" width="414" height="44" alt="Código de Holgura en GitHub" /></a></p>
 
-<p align="center"><a href="https://github.com/glinbor-studio/streamore"><img src="assets/cards/streamore.svg" width="830" alt="Streamore, en producción: un solo reproductor Flutter para Android y Windows. Android (APK) y Windows (Microsoft Store). Flutter, Dart, Riverpod y media_kit." /></a></p>
+<p align="center"><a href="https://github.com/glinbor-studio/streamore"><img src="assets/cards/streamore.svg" width="830" alt="Streamore, en producción: un solo reproductor Flutter para Android y Windows. Android (APK), Windows (Microsoft Store) y Android TV próximamente. Flutter, Dart, Riverpod y media_kit." /></a></p>
 
 <p align="center"><a href="https://apps.microsoft.com/detail/9NHR5R59ZSVC"><img src="assets/cards/btn-store-276.png" width="276" height="44" alt="Streamore en la Microsoft Store" /></a><a href="https://github.com/glinbor-studio/streamore/releases/latest"><img src="assets/cards/btn-apk-276.png" width="276" height="44" alt="Descargar el APK de Streamore" /></a><a href="https://github.com/glinbor-studio/streamore"><img src="assets/cards/btn-code-276.png" width="276" height="44" alt="Código de Streamore en GitHub" /></a></p>
 
